@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset hasil preprocessing
+*.npy
+dataset_bunga_clean/
+preprocessing/dataset_bunga_clean/
+
+# Environment
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Raw image dataset
+dataset_bunga_raw/
+
